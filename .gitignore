@@ -13,3 +13,9 @@ local.properties
 # OS
 .DS_Store
 Thumbs.db
+
+# Local / logs
+.env
+*.log
+.kotlin/
+/captures/
